@@ -1,30 +1,33 @@
-Welcome to the Python-Fundamentals wiki!
+# Welcome to the Python-Fundamentals wiki!
 
 Python is a high-level, interpreted, and general-purpose programming language that is easy to learn and has a simple syntax. It is a versatile language and can be used for a wide range of applications, such as web development, data analysis, machine learning, and artificial intelligence. Its simplicity and ease of use, combined with its extensive libraries and frameworks, make it a go-to language for a variety of technical tasks. Whether you're building machine learning models, automating workflows, or developing web applications, Python is a language that can handle it all with grace and ease. Python has also a vast library of modules and packages that make it easier to accomplish complex tasks with minimal coding.
 
-Some of the key features of Python are:
+## Some of the key features of Python are:
 
-Interpreted language
-Object-oriented
-Dynamically typed
-Cross-platform
-Data Types
+* Interpreted language
+* Object-oriented
+* Dynamically typed
+* Cross-platform
+
+### Data Types
 Python supports several data types, including: Numbers (int, float, complex), Strings, Lists, Tuples, Sets, Dictionaries, Boolean. Understanding data types is important as it allows you to work with data effectively and manipulate it to achieve your desired results.
 
-Variables
+### Variables
 Variables are used to store data in a program. In Python, variables are dynamically typed, meaning you do not need to declare the type of a variable explicitly. To assign a value to a variable, you can use the equal (=) operator.
 
 x = 10
 y = "Hello World"
-Control Flow / If-Statements
+
+### Control Flow / If-Statements
 Control flow statements are used to control the flow of a program. Python supports the following control flow statements: if...else statements, for loops, while loops, break and continue statements. These statements allow you to write programs that can make decisions and repeat tasks based on certain conditions.
 
-Functions
+### Functions
 Functions are blocks of code that can be reused multiple times in a program. They allow you to write modular and reusable code, which can save you a lot of time and effort. To define a function, you use the def keyword followed by the function name and parameters.
 
 def add_numbers(x, y):
     return x + y
-Classes
+
+### Classes
 Classes are used to define objects in Python. They allow you to encapsulate data and behavior into a single unit, making it easier to work with complex data structures. To define a class, you use the class keyword followed by the class name.
 
 class Rectangle:
@@ -34,12 +37,15 @@ class Rectangle:
 
     def area(self):
         return self.length * self.width
-Modules
+
+### Modules
 Modules are files that contain Python code. They allow you to organize your code into logical units, making it easier to manage and reuse. Python comes with a large number of built-in modules, and you can also create your own modules.
 
 import math
 print(math.pi)
-Here are some examples of popular Python modules:
+
+
+## Here are some examples of popular Python modules:
 
 os module: Provides a way to interact with the operating system, including tasks such as file and directory operations, process management, and user and group management.
 
@@ -61,8 +67,10 @@ numpy module: Provides fast, efficient arrays for numerical computing, allowing 
 
 pandas module: Provides data analysis and manipulation tools, allowing you to work with structured data such as spreadsheets and SQL tables.
 
-File Handling
+### File Handling
 File handling is the process of reading from and writing to files on your computer. Python provides several functions for file handling, including open(), read(), write(), and close(). Understanding file handling is important for working with data stored in files.
 
-Conclusion
+### Conclusion
 Python is a powerful and versatile language that is easy to learn and use. Understanding the fundamentals of Python, such as data types, variables, control flow statements, functions, classes, modules, and file handling, can help you become a more effective programmer.
+
+SK | OsloMet 2022

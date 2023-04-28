@@ -72,5 +72,3 @@ File handling is the process of reading from and writing to files on your comput
 
 ### Conclusion
 Python is a powerful and versatile language that is easy to learn and use. Understanding the fundamentals of Python, such as data types, variables, control flow statements, functions, classes, modules, and file handling, can help you become a more effective programmer.
-
-SK | OsloMet 2022
